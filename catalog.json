@@ -4,23 +4,23 @@
     {
       "id": "bimmerhub_cid_bg",
       "kind": "app",
-      "version": "0.1.38",
+      "version": "0.1.46",
       "title": "TCsF 转向视频 Beta",
-      "description": "Beta 测试版。须配备原厂 360° 全景影像，且车辆处于点火运行状态。",
+      "description": "全屏及 X/Y 调节；新增 0–64 px 圆角和 EN / 中文切换。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "bimmerhub-cid-bg": "0.1.33",
+        "bimmerhub-cid-bg": "0.1.46",
         "mgu-render": "0.6.26",
         "bimmerhub-cam34": "0.2.1"
       },
       "artifact": {
-        "name": "bimmerhub_cid_bg@0.1.38.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.38.tgz",
-        "size": 764857,
-        "sha256": "6ad28929fe6123372e386780cec1f03576ddd80fec75a4b999f8d7b5385fbff7"
+        "name": "bimmerhub_cid_bg@0.1.46.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.46.tgz",
+        "size": 916828,
+        "sha256": "beeffdc379e2219d00f2a5e3f93ac9c68ee04a5c5a5de55a99622c553e5c3ae6"
       },
       "icon": "https://github.com/TCSF-MGU/app/releases/download/catalog/layercheck.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f"
@@ -28,7 +28,7 @@
     {
       "id": "bimmerhub-cid-bg",
       "kind": "tool",
-      "version": "0.1.33",
+      "version": "0.1.46",
       "title": "TC CID Background Helper",
       "description": "亮灯时不按固定时间结束画面；断流保护和原厂泊车让位不变。",
       "uninstallable": true,
@@ -39,10 +39,10 @@
         "mgu-deploy": "0.7.0"
       },
       "artifact": {
-        "name": "bimmerhub-cid-bg@0.1.33.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.33.tgz",
-        "size": 9037,
-        "sha256": "e4e3198f3fb1654e8e86fe266cf6a94ff9632e66cfcb234d0fc631860dbde233"
+        "name": "bimmerhub-cid-bg@0.1.46.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.46.tgz",
+        "size": 11729,
+        "sha256": "a18f272bd03fae5b2d973cfeccd7ce0e4a8e732bda8c8a24fa6da01f8af5b520"
       }
     },
     {
