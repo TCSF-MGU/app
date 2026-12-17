@@ -4,23 +4,23 @@
     {
       "id": "bimmerhub_cid_bg",
       "kind": "app",
-      "version": "0.1.49",
+      "version": "0.1.50",
       "title": "TCsF 转向视频 Beta",
-      "description": "TCsF 转向视频 Beta：横屏逻辑尺寸适配、诊断代码与固定布局对照。须具备原厂 360° 全景影像。",
+      "description": "需要原厂 360°。H4 请核对 Helper 0.1.50+ 及待重启状态。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "bimmerhub-cid-bg": "0.1.49",
+        "bimmerhub-cid-bg": "0.1.50",
         "mgu-render": "0.6.26",
         "bimmerhub-cam34": "0.2.1"
       },
       "artifact": {
-        "name": "bimmerhub_cid_bg@0.1.49.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.49.tgz",
-        "size": 916960,
-        "sha256": "4f717178fc668defe2052778c2c4f75163dd57aff36cde265f27a16c797960ce"
+        "name": "bimmerhub_cid_bg@0.1.50.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.50.tgz",
+        "size": 911111,
+        "sha256": "ce6825a6cc94199e915d09e9d26b2dc21b1a4a72d912556d6b45970a649e4f27"
       },
       "icon": "https://github.com/TCSF-MGU/app/releases/download/catalog/layercheck.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f"
@@ -28,9 +28,9 @@
     {
       "id": "bimmerhub-cid-bg",
       "kind": "tool",
-      "version": "0.1.49",
+      "version": "0.1.50",
       "title": "TC CID Background Helper",
-      "description": "转向视频后台：按渲染器报告等比适配。若商店显示等待重启，请停车后重启。",
+      "description": "支持运行版本检查。更新后如提示等待重启，请停车后重启主机。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
@@ -39,10 +39,10 @@
         "mgu-deploy": "0.7.0"
       },
       "artifact": {
-        "name": "bimmerhub-cid-bg@0.1.49.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.49.tgz",
-        "size": 12100,
-        "sha256": "5f13ef8b4cad237e85fc950a0046b1257e172eb5ed2d1c102af7b0d2b2d61d13"
+        "name": "bimmerhub-cid-bg@0.1.50.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.50.tgz",
+        "size": 11964,
+        "sha256": "50cd337860ccaa6445d4cb30fde1126260b2eaf6b807882feac024695dbbfefd"
       }
     },
     {
