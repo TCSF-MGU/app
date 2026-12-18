@@ -25,29 +25,30 @@ The app waits for both the receiver and the display layer to be ready before req
 2. Use the official Store's shared Renderer (`mgu-render` 0.6.26 or later). If a compatible version is already installed, keep it. For offline installation, install Renderer and `mgu-deploy` 0.7.0 or later beforehand.
 3. Update **TC CID Background Helper** first, then **Turn Video**, both to **0.1.51**. Use the original installation source for each. If the Store shows a pending restart, restart the head unit while parked.
 
-## If no video appears
-
-- Check that the factory surround view works. Close the parking view and test each turn signal separately while parked.
-- For **H4**, check the installed Helper version and any pending restart. For **C2**, stop testing because the app could not confirm that the camera session ended.
-- If Renderer updates are blocked, keep the shared Renderer installed. Do not force removal or use an older USB backup to update it.
-- Use the [Windows Log Analyzer](#windows-log-analyzer-v10) to prepare a diagnostic summary for your own coding agent.
-
 ## Uninstall
 
 Remove Turn Video first. Remove TC CID Background Helper only if no other app needs it. Leave the shared Renderer installed.
 
-## Troubleshoot your vehicle
+## On-screen fault codes
 
-### Windows Log Analyzer v1.0
+Open **Turn Video** and check **Status** after a failed turn signal test while parked. The app normally shows **Side camera unavailable [code]**. H4 has its own message. Note the exact code, the affected side and whether the status reached **Connecting**.
 
-[Download the Windows tool and source](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-SideView-Log-Analyzer-Windows-v1.0.zip) · [Review the C# source](tools/windows/SideViewCheck.cs)
+**A missing component does not always produce a code.** The Store may block installation before the app starts. During a preview, the first failure can hide later ones. A code identifies where the attempt stopped, not proof that a component is missing.
 
-**For Windows PCs only.** This unsigned utility reads exported logs locally. It cannot connect to the car or collect logs. Do not install the ZIP on your head unit.
+| Code | What happened | First check |
+|---|---|---|
+| **H1** | The app could not connect to the Helper, or the connection closed before it was ready. | Check that TC CID Background Helper is installed. Complete any pending restart while parked. |
+| **H2** | The Helper rejected a command or the layout handshake failed. | Check the App and Helper versions. Compare Fixed layout with Full-screen overlay. |
+| **H3** | The Helper is already handling another session. | Cancel the signal and let the previous preview close before trying again. |
+| **H4** | The running Helper returned an unsupported or unrecognized version response. | The screen says **Update Helper 0.1.50+ [H4]**. The 0.1.51 Store package requires Helper **0.1.51 or newer**. Check the installed version and pending restart. |
+| **R1** | The renderer reported unsupported logical display dimensions. | Record the reported width and height if available. Panel size in inches is not enough. |
+| **R2** | The Helper could not connect to Renderer, lost the connection, or could not obtain a video layer. | Check the official Store’s shared Renderer, version **0.6.26 or newer**. Do not force removal. |
+| **R3** | Layer placement, frame submission or display failed. A first-frame timeout can also appear here. | Note whether a picture ever appeared. Compare the same side in Fixed layout. |
+| **V1** | Camera 3/4 was unavailable or video frames were missing, invalid or stalled. | Check the installed receiver version (**0.2.1** for this release). Compare left and right. |
+| **C1** | The factory camera state was unavailable or unsuitable, or the requested view failed. | Check factory Surround View, then close the parking screen normally. This can occur before any camera request. |
+| **C2** | The app could not confirm that the camera session ended. | **Cancel the signal and stop testing.** Do not repeatedly trigger the camera or force a release. |
+| **E1** | The error did not match a more specific category. | Record the preceding status, side, software version and time to failure. |
 
-1. Extract the ZIP and open `SideViewCheck.exe` on Windows x64 with .NET Framework 4.8. Try `Example.log` for a simulated case.
-2. Enter your vehicle details without a VIN, then open your own exported text log. Compare the left and right camera timelines.
-3. Save `Report.txt` and `Agent-Task.md`. Remove identifying details from both files before sharing them with your own coding agent. Keep raw logs private. If you have no log, start with `No-Log-Task.md`.
-4. Ask your agent to compare the left and right timelines, identify where the failure occurred and explain what evidence is missing. Have it work in a separate copy of the [0.1.51 source](https://github.com/TCSF-MGU/app/archive/1157374bf07389b4d464e34a474d45ef3e6e4ca3.zip).
-5. If the evidence supports a vehicle-specific fix, ask your agent to implement the smallest change and test it offline. Keep the original installation intact. Verify both directions, hazard cancellation, factory parking priority and camera release before considering a parked test.
+**No code?** If the status stays at **Waiting for turn signal**, the app may not be receiving direction events. **Signal unavailable**, **Paused for hazard lights** and **Factory parking view** are separate status messages. A cancelled turn may return directly to the waiting state.
 
-The ZIP includes the source, build script and offline tests. SHA-256 for the ZIP is `adb71e3b266d4f42190e775b273cc2369f38ec540397677ac4254c8ee90fc827`.
+If you need help adapting the code, give your coding agent the exact status, vehicle model and year, iDrive software version, installed component versions and results for each side. Ask it to review a [separate source copy](SOURCE.md) and test changes offline. Omit your VIN and personal information.
