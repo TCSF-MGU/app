@@ -28,9 +28,9 @@ The script builds the two tgz files into a new build- directory, compares the un
 
 This snapshot contains the JavaScript and resources shipped in 0.1.51. Some files were already minified. The review directory contains reading copies formatted with Prettier 3.5.3, not the original pre-minification sources. The build uses the shipped files. No BMW SDK is bundled.
 
-感谢 Turn View 及上游项目贡献者。各组件保留原许可。本次公开未为整个仓库另行授予统一许可证。
+本项目基于 Side View 开发，感谢上游项目贡献者。各组件保留原许可。本次公开未为整个仓库另行授予统一许可证。
 
-Thanks to the Turn View and upstream contributors. Existing component licenses apply. No new blanket license is granted by this publication.
+TCsF Turn Video is based on Side View. Thanks to the upstream contributors. Existing component licenses apply. No new blanket license is granted by this publication.
 
 - [App notices](apps/turn-video/THIRD-PARTY-NOTICES.txt)
 - [Helper notices](native/cid-helper/files/NOTICE) · [Renderer client license](native/cid-helper/files/LICENSE.mgu-renderd)
