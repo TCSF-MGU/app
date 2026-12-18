@@ -30,7 +30,7 @@ The app waits for both the receiver and the display layer to be ready before req
 - Check that the factory surround view works. Close the parking view and test each turn signal separately while parked.
 - For **H4**, check the installed Helper version and any pending restart. For **C2**, stop testing because the app could not confirm that the camera session ended.
 - If Renderer updates are blocked, keep the shared Renderer installed. Do not force removal or use an older USB backup to update it.
-- [Report problems to TCSF-MGU](https://github.com/TCSF-MGU/app/issues) with the vehicle model, head unit software version, fault code, and installed versions and sources of Store, Updater, and Renderer. Remove personal details from screenshots.
+- Use the [Windows Log Analyzer](#windows-log-analyzer-v10) to prepare a diagnostic summary for your own coding agent.
 
 ## Uninstall
 
@@ -46,20 +46,8 @@ Remove Turn Video first. Remove TC CID Background Helper only if no other app ne
 
 1. Extract the ZIP and open `SideViewCheck.exe` on Windows x64 with .NET Framework 4.8. Try `Example.log` for a simulated case.
 2. Enter your vehicle details without a VIN, then open your own exported text log. Compare the left and right camera timelines.
-3. Save `Report.txt` and `Agent-Task.md`. Review and redact the task before sharing it with your coding agent. If you have no log, use `No-Log-Task.md` instead.
+3. Save `Report.txt` and `Agent-Task.md`. Remove identifying details from both files before sharing them with your own coding agent. Keep raw logs private. If you have no log, start with `No-Log-Task.md`.
+4. Ask your agent to compare the left and right timelines, identify where the failure occurred and explain what evidence is missing. Have it work in a separate copy of the [0.1.51 source](https://github.com/TCSF-MGU/app/archive/1157374bf07389b4d464e34a474d45ef3e6e4ca3.zip).
+5. If the evidence supports a vehicle-specific fix, ask your agent to implement the smallest change and test it offline. Keep the original installation intact. Verify both directions, hazard cancellation, factory parking priority and camera release before considering a parked test.
 
 The ZIP includes the source, build script and offline tests. SHA-256 for the ZIP is `adb71e3b266d4f42190e775b273cc2369f38ec540397677ac4254c8ee90fc827`.
-
-### Browser self-check
-
-[Download the offline camera check](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Side-Camera-Check.html) · [Full troubleshooting guide and fault codes](docs/troubleshooting.md) · [Tool source](tools/side-camera-check.html)
-
-Save the HTML file on your computer and open it in a browser. Choose the symptom and fault code, then enter the installed versions if known. You can also paste a short log excerpt. The tool works offline, does not access the car and excludes raw logs from the support summary. Do not install it on the head unit.
-
-| What you see | First check |
-|---|---|
-| Still waiting when you signal | Check that Side cam is on. Compare left and right with hazards off. |
-| Connecting, then unavailable | The app detected a turn. Record the code and how many seconds passed. |
-| Active but black or frozen | Compare Fixed layout and Full-screen overlay on the same side. |
-| Only one side works | Note whether both sides reach Connecting. A trigger failure and a missing video frame need different checks. |
-| Settings cannot be saved | A fresh zero-speed reading is required even when the vehicle is parked. |
