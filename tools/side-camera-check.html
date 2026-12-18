@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>TCsF · Side camera check</title>
+<style>*{box-sizing:border-box}body{margin:auto;max-width:820px;background:#f1f5fa;color:#15324d;font:17px/1.5 system-ui;padding:24px}h1{line-height:1.1;margin:12px 0}small{font-weight:700;color:#196665}section{background:white;padding:22px;margin:18px 0;border-radius:16px}label{display:block;font-size:15px;font-weight:650;margin-bottom:12px}select,input,textarea,button{font:inherit;width:100%;padding:10px;border:1px solid #9eafc3;border-radius:8px;background:white;color:inherit}button{background:#134975;color:white;cursor:pointer;margin-top:10px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:10px}#result{border-left:6px solid #138377}#result.warn{border-color:#be4620;background:#fff3e9}h2{margin:0;font-size:21px}li{margin-bottom:8px}textarea{font-size:14px}summary{cursor:pointer}button:last-child{background:#fff;color:#134975}</style>
+<small>TCsF TURN VIDEO / 0.1.51 BETA</small><h1>Side camera check</h1>
+Based on Side View. Park before troubleshooting. This offline guide uses your observations. It cannot read the vehicle, confirm camera release or change settings. Nothing is uploaded.
+<section>
+<label>What happened?<select id="sym"><option value="unknown">Choose a symptom</option><option value="start">App will not open</option><option value="signal">No response to a turn signal</option><option value="hazard">Paused for hazards</option><option value="park">Factory parking view</option><option value="connecting">Connecting, then unavailable</option><option value="black">Active, but black or frozen</option><option value="lost">Video disappears</option><option value="layout">Wrong size or position</option><option value="save">Cannot adjust or save</option><option value="upgrade">Renderer update blocked</option><option value="wrong">Wrong side or factory camera malfunction</option></select></label>
+<label>Fault code shown on screen<select id="code"><option value="">None or unknown</option></select></label>
+<div id="grid"><label>Factory 360°<select id="factory"><option>Unknown</option><option>Working</option><option>Not equipped</option><option>Faulty</option></select></label>
+<label>Affected side<select id="side"><option>Unknown</option><option>Left</option><option>Right</option><option>Both</option></select></label>
+<label>Fixed layout<select id="fixed"><option>Not tested</option><option>Works</option><option>Fails</option></select></label>
+<label>Restart pending<select id="restart"><option>Unknown</option><option>Yes</option><option>No</option></select></label></div>
+<details><summary>Installed versions and optional log excerpt</summary><p>Use installed versions. Leave unknown fields blank.</p><div id="versions"></div>
+<label>One session only. Remove personal data first.<textarea id="log" rows="4" placeholder="Optional CID first-frame lines"></textarea></label></details></section>
+<section id="result" aria-live="polite"><h2 id="title"></h2><ul id="tips"></ul></section>
+<section><h2>Support summary</h2><p>Copy this text manually. Add your model, year and iDrive software version. Raw log text is excluded.</p><textarea id="report" readonly rows="9"></textarea><button id="copy">Select summary</button><button id="reset">Clear all fields</button></section>
+<script>
+const el=id=>document.getElementById(id),val=id=>el(id).value.trim();
+const codes={
+H1:'Helper connection failed. Check whether TC CID Background Helper is installed and has finished starting.',
+H2:'Helper command or layout mismatch. Check both versions. Compare Fixed layout with Full-screen overlay.',
+H3:'Helper busy. Cancel the previous signal and close competing aftermarket previews. Allow cleanup to finish.',
+H4:'Helper version check failed. Compare installed App and Helper versions and check pending restarts.',
+C1:'Camera state or request problem. Close factory parking normally. Check for stale state or a missing view confirmation.',
+C2:'The app could not confirm that its camera session ended. Cancel the signal and stop testing. Do not repeatedly trigger the camera or force a release. Record the preceding status for support.',
+V1:'Receiver or frame problem. Check Camera 3/4 and whether frames arrived or stalled after camera confirmation.',
+R1:'Unsupported display geometry. Record the logical width and height reported by Renderer if available.',
+R2:'Renderer connection or video layer check failed. Check the built-in Store source, installed Renderer and pending restart.',
+R3:'Layer or frame problem. Check whether the first frame arrived. This code alone does not prove a renderer defect.',
+E1:'Unclassified failure. Record the last status and exact error text.'};
+const symptoms={unknown:'Select the last symptom or fault code you observed.',start:'Check installation errors and whether other Store apps open.',signal:'Confirm Side cam is On and the ignition is on. Compare both directions. Waiting for turn signal does not prove the app received direction events.',hazard:'Confirm hazards have ended and both indicators are off. An earlier hazard event may still be latched. Never bypass hazard detection.',park:'Factory parking takes priority. Wait until its screen closes normally.',connecting:'The turn was detected. Check the fault code. Camera setup, Helper or receiver readiness can fail before any camera request.',black:'Active only confirms a layer was reported visible. Compare Fixed layout and check receiver frames.',lost:'Note whether the turn signal ended, parking took priority or a frame stalled.',layout:'While parked, choose Adjust → Display mode → minus → Save. Compare Fixed layout on a fresh turn. Plus restores Full-screen overlay.',save:'Controls require a valid zero-speed reading within three seconds. Wait while parked. Do not simulate speed.',upgrade:'Remove old USB media and refresh the built-in Store and TCSF-MGU/app Releases. Never force removal of the shared Renderer.',wrong:'Cancel the signal and stop testing. Record the side and factory camera behavior. Do not rely on this preview.'};
+const min={App:'0.1.51',Helper:'0.1.51','Camera 3/4':'0.2.1',Renderer:'0.6.26'};
+for(const key of Object.keys(codes))el('code').add(new Option(key,key));
+for(const [k,v] of Object.entries(min)){let l=document.createElement('label'),i=document.createElement('input');l.textContent=k;i.id=k;i.placeholder='Reference '+v;l.append(i);el('versions').append(l)}
+function compare(a,b){let p=a.split('.'),q=b.split('.');for(let i=0;i<3;i++)if(+p[i]!==+q[i])return +p[i]- +q[i];return 0}
+function update(){
+const log=val('log'),sym=val('sym'),stop=/\bC2\b|ICAM RELEASE UNCERTAIN/i.test(log)||val('code')==='C2';
+const c=stop?'C2':val('code')||Array.from(log.matchAll(/(?:D-|ERROR |\[)([HCRVE]\d)\b/g)).map(m=>m[1]).filter(k=>codes[k]).pop();
+const unsafe=stop||sym==='wrong'||val('factory')==='Faulty';
+const tips=[],summary=['TCsF 0.1.51 check',el('sym').selectedOptions[0].text,'Code: '+(c||'unknown')];
+for(const id of ['factory','side','fixed','restart'])summary.push(id+': '+val(id));
+if(c&&(!unsafe||stop))tips.push(codes[c]);
+if(unsafe){if(!stop)tips.unshift(symptoms.wrong)}
+else if(val('factory')==='Not equipped')tips.unshift('This build requires factory 360° Surround View. A reversing camera alone is insufficient.');
+else{
+if(sym!=='unknown'||!c)tips.push(symptoms[sym]);
+if(val('restart')==='Yes')tips.unshift('Complete the pending restart while parked before another test.');
+if(val('fixed')==='Works'&&['black','layout','connecting'].includes(sym))tips.push('Fixed layout works. Try Full-screen overlay with Recenter, 75% size and zero corner radius. Save and compare the same side.');
+if(['Left','Right'].includes(val('side')))tips.push('Compare the two directions. If only one reaches Connecting, check light events first. Otherwise compare requested and confirmed views.');
+}
+for(const [k,v] of Object.entries(min)){let a=val(k);if(!a)continue;if(!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(a)){if(!unsafe)tips.push(k+' needs a version such as '+v);continue}summary.push(k+': '+a);if(!unsafe&&compare(a,v)<0)tips.push(k+' is below '+v+'. Check '+(k==='Renderer'?'the built-in Store.':'the original installation source.'))}
+const stages=['guard-clear','renderer-ready','receiver-ready','icam-start','icam-confirmed','first-frame-submitted','on-screen'];
+const seen=stages.filter(s=>log.includes(s));if(seen.length){summary.push('Observed: '+seen.join(', '));if(!unsafe&&!seen.includes('on-screen')){tips.push(seen.includes('first-frame-submitted')?'Frame submitted. Check for on-screen confirmation.':seen.includes('icam-confirmed')?'Camera confirmed. Check for the first frame.':seen.includes('icam-start')?'Check the returned camera perspective.':'Look for both receiver-ready and renderer-ready. Missing log lines alone do not prove failure.')}}
+el('result').className=unsafe?'warn':'';el('title').textContent=unsafe?'Stop testing':c?'Check '+c:'Where to look';el('tips').replaceChildren(...tips.map(t=>{let li=document.createElement('li');li.textContent=t;return li}));el('report').value=summary.join('\n')}
+document.addEventListener('input',update);el('copy').onclick=()=>el('report').select();el('reset').onclick=()=>{document.querySelectorAll('input,textarea,select').forEach(x=>x.tagName==='SELECT'?x.selectedIndex=0:x.value='');update()};update();
+</script></html>
