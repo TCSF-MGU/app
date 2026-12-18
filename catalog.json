@@ -4,23 +4,23 @@
     {
       "id": "bimmerhub_cid_bg",
       "kind": "app",
-      "version": "0.1.50",
+      "version": "0.1.51",
       "title": "TCsF 转向视频 Beta",
-      "description": "需要原厂 360°。H4 请核对 Helper 0.1.50+ 及待重启状态。",
+      "description": "共用 MGU Store 官方渲染器 0.6.26 或以上。请刷新内置源并移除旧安装盘。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "bimmerhub-cid-bg": "0.1.50",
+        "bimmerhub-cid-bg": "0.1.51",
         "mgu-render": "0.6.26",
         "bimmerhub-cam34": "0.2.1"
       },
       "artifact": {
-        "name": "bimmerhub_cid_bg@0.1.50.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.50.tgz",
-        "size": 911111,
-        "sha256": "ce6825a6cc94199e915d09e9d26b2dc21b1a4a72d912556d6b45970a649e4f27"
+        "name": "bimmerhub_cid_bg@0.1.51.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.51.tgz",
+        "size": 911117,
+        "sha256": "ac47d5f1da8d8f08754a32a217ee16597e149bf0d735dd55810d224882323a96"
       },
       "icon": "https://github.com/TCSF-MGU/app/releases/download/catalog/layercheck.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f"
@@ -28,9 +28,9 @@
     {
       "id": "bimmerhub-cid-bg",
       "kind": "tool",
-      "version": "0.1.50",
+      "version": "0.1.51",
       "title": "TC CID Background Helper",
-      "description": "支持运行版本检查。更新后如提示等待重启，请停车后重启主机。",
+      "description": "支持来源失效后卸载。请先卸载依赖它的转向视频应用。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
@@ -39,10 +39,10 @@
         "mgu-deploy": "0.7.0"
       },
       "artifact": {
-        "name": "bimmerhub-cid-bg@0.1.50.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.50.tgz",
-        "size": 11964,
-        "sha256": "50cd337860ccaa6445d4cb30fde1126260b2eaf6b807882feac024695dbbfefd"
+        "name": "bimmerhub-cid-bg@0.1.51.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.51.tgz",
+        "size": 11991,
+        "sha256": "5c75125bf584f2a3a595610c6bca134fe67866eccacc11b480f72039d0402b96"
       }
     },
     {
@@ -65,158 +65,6 @@
       },
       "optional": true,
       "description": "安装转向视频时自动补齐的摄像头接收器（GPL-3.0-or-later）。"
-    },
-    {
-      "id": "mgu-render",
-      "kind": "tool",
-      "title": "Renderer",
-      "description": "Draws apps' screens on the GPU, over the HMI or inside the app's page",
-      "version": "0.6.26",
-      "artifact": {
-        "name": "mgu-render@0.6.26.tgz",
-        "size": 104142,
-        "sha256": "b382759660790515c587d2bafd200fb7bf371148091589696fc9e9caca8fd00d",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/mgu-render@0.6.26.tgz"
-      },
-      "requires": {
-        "mgu-deploy": "0.6.9"
-      },
-      "optional": true,
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ],
-      "mguProvides": "renderer",
-      "texts": {
-        "ar": {
-          "title": "العارض",
-          "description": "يرسم شاشات التطبيقات باستخدام وحدة معالجة الرسومات، فوق واجهة HMI أو داخل صفحة التطبيق"
-        },
-        "cs": {
-          "title": "Renderer",
-          "description": "Vykresluje obrazovky aplikací na GPU, nad HMI nebo uvnitř stránky aplikace"
-        },
-        "da": {
-          "title": "Renderer",
-          "description": "Tegner apps' skærme på GPU'en, oven på HMI'en eller inde på appens side"
-        },
-        "de": {
-          "title": "Renderer",
-          "description": "Zeichnet die Bildschirme von Apps auf der GPU, über dem HMI oder in der Seite der App"
-        },
-        "el": {
-          "title": "Απόδοση γραφικών",
-          "description": "Σχεδιάζει τις οθόνες των εφαρμογών στη GPU, πάνω από το HMI ή μέσα στη σελίδα της εφαρμογής"
-        },
-        "es-US": {
-          "title": "Renderizador",
-          "description": "Dibuja las pantallas de las apps en la GPU, sobre el HMI o dentro de la página de la app"
-        },
-        "es": {
-          "title": "Renderizador",
-          "description": "Dibuja las pantallas de las apps en la GPU, sobre el HMI o dentro de la página de la app"
-        },
-        "fi": {
-          "title": "Renderöijä",
-          "description": "Piirtää sovellusten näkymät GPU:lla HMI:n päälle tai sovelluksen sivulle"
-        },
-        "fr-CA": {
-          "title": "Moteur de rendu",
-          "description": "Dessine les écrans des applis sur le GPU, par-dessus l'IHM ou dans la page de l'appli"
-        },
-        "fr": {
-          "title": "Moteur de rendu",
-          "description": "Dessine les écrans des apps sur le GPU, par-dessus l'IHM ou dans la page de l'app"
-        },
-        "he": {
-          "title": "מנוע רינדור",
-          "description": "מצייר את מסכי האפליקציות במעבד הגרפי, מעל ממשק ה-HMI או בתוך דף האפליקציה"
-        },
-        "hu": {
-          "title": "Renderelő",
-          "description": "Az alkalmazások képernyőit a GPU-n rajzolja, a HMI fölé vagy az alkalmazás oldalán belül"
-        },
-        "id": {
-          "title": "Renderer",
-          "description": "Menggambar layar aplikasi di GPU, di atas HMI atau di dalam halaman aplikasi"
-        },
-        "it": {
-          "title": "Renderer",
-          "description": "Disegna le schermate delle app sulla GPU, sopra l'HMI o nella pagina dell'app"
-        },
-        "ja": {
-          "title": "レンダラー",
-          "description": "アプリの画面を GPU で描画し、HMI の上またはアプリのページ内に表示します"
-        },
-        "ko": {
-          "title": "렌더러",
-          "description": "GPU로 앱 화면을 그려 HMI 위 또는 앱 페이지 안에 표시합니다"
-        },
-        "nb": {
-          "title": "Gjengiver",
-          "description": "Tegner appenes skjermbilder med GPU-en, over HMI-en eller inne på appens side"
-        },
-        "nl": {
-          "title": "Renderer",
-          "description": "Tekent de schermen van apps op de GPU, over de HMI of binnen de pagina van de app"
-        },
-        "pl": {
-          "title": "Renderer",
-          "description": "Rysuje ekrany aplikacji na GPU, nad HMI lub wewnątrz strony aplikacji"
-        },
-        "pt-BR": {
-          "title": "Renderizador",
-          "description": "Desenha as telas dos apps na GPU, sobre o HMI ou dentro da página do app"
-        },
-        "pt": {
-          "title": "Renderizador",
-          "description": "Desenha os ecrãs das apps na GPU, sobre o HMI ou dentro da página da app"
-        },
-        "ro": {
-          "title": "Renderer",
-          "description": "Desenează ecranele aplicațiilor pe GPU, peste HMI sau în pagina aplicației"
-        },
-        "ru": {
-          "title": "Рендерер",
-          "description": "Отрисовывает экраны приложений на GPU поверх HMI или внутри страницы приложения"
-        },
-        "sk": {
-          "title": "Renderer",
-          "description": "Vykresľuje obrazovky aplikácií na GPU, nad HMI alebo vnútri stránky aplikácie"
-        },
-        "sl": {
-          "title": "Renderer",
-          "description": "Riše zaslone aplikacij na GPU, nad HMI ali znotraj strani aplikacije"
-        },
-        "sv": {
-          "title": "Renderare",
-          "description": "Ritar appars skärmar på GPU:n, ovanpå HMI:t eller inuti appens sida"
-        },
-        "th": {
-          "title": "ตัวเรนเดอร์",
-          "description": "วาดหน้าจอของแอปด้วย GPU บน HMI หรือภายในหน้าของแอป"
-        },
-        "tr": {
-          "title": "Oluşturucu",
-          "description": "Uygulama ekranlarını GPU üzerinde, HMI'ın üstünde veya uygulamanın sayfasında çizer"
-        },
-        "uk": {
-          "title": "Рендерер",
-          "description": "Відмальовує екрани програм на GPU поверх HMI або всередині сторінки програми"
-        },
-        "vi": {
-          "title": "Trình kết xuất",
-          "description": "Vẽ màn hình của ứng dụng bằng GPU, đè lên HMI hoặc bên trong trang của ứng dụng"
-        },
-        "zh-CN": {
-          "title": "渲染器",
-          "description": "在 GPU 上绘制应用画面，叠加在 HMI 之上或显示在应用页面内"
-        },
-        "zh-TW": {
-          "title": "渲染器",
-          "description": "在 GPU 上繪製應用程式畫面，疊加於 HMI 之上或顯示在應用程式頁面內"
-        }
-      }
     }
   ]
 }
