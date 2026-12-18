@@ -2,12 +2,26 @@
 
 **iDrive 7 · 0.1.51 Beta · Factory 360° Surround View required**
 
-Turn Video shows the left or right side camera on the BMW center display when you signal a turn. The camera appears over the current screen and closes when you cancel the signal. Factory parking views take priority.
+Based on **Side View**, TCsF Turn Video shows the left or right side camera on the BMW center display when you signal a turn. The camera appears over the current screen and closes when you cancel the signal. Factory parking views take priority.
 
 > [!WARNING]
 > **Vehicle compatibility varies.** Some models and software versions have not been tested. On these vehicles, the video feed may be temporarily unavailable even when the app detects the turn signal. You may need to troubleshoot the setup yourself and adjust it to match your vehicle’s camera equipment and head unit software.
 >
-> This release has passed offline checks only. Test while parked. Stop testing if you see **C2**.
+> This release has passed offline checks only. Test while parked. **C2** means the app could not confirm that the camera session ended. Cancel the turn signal and stop testing. Do not repeatedly trigger the camera.
+
+## Troubleshoot your vehicle
+
+[Download the offline camera check](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Side-Camera-Check.html) · [Full troubleshooting guide and fault codes](docs/troubleshooting.md) · [Tool source](tools/side-camera-check.html)
+
+Save the HTML file on your computer and open it in a browser. Choose the symptom and fault code, then enter the installed versions if known. You can also paste a short log excerpt. The tool works offline, does not access the car and excludes raw logs from the support summary. Do not install it on the head unit.
+
+| What you see | First check |
+|---|---|
+| Still waiting when you signal | Check that Side cam is on. Compare left and right with hazards off. |
+| Connecting, then unavailable | The app detected a turn. Record the code and how many seconds passed. |
+| Active but black or frozen | Compare Fixed layout and Full-screen overlay on the same side. |
+| Only one side works | Note whether both sides reach Connecting. A trigger failure and a missing video frame need different checks. |
+| Settings cannot be saved | A fresh zero-speed reading is required even when the vehicle is parked. |
 
 ## How it works
 
