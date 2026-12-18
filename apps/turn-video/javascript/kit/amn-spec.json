@@ -1,0 +1,46 @@
+{
+  "id": "bimmerhub_cid_bg",
+  "title": "TCsF 转向视频 Beta",
+  "version": "0.1.51",
+  "screens": [
+    {
+      "name": "MAIN",
+      "kind": "canvas",
+      "title": "TCsF 转向视频 Beta",
+      "nativeButtons": true,
+      "buttons": [
+        [
+          "BTN_TURN",
+          "转向侧摄"
+        ],
+        [
+          "Z_ITEM",
+          "切换调节项"
+        ],
+        [
+          "Z_MINUS",
+          "−"
+        ],
+        [
+          "Z_PLUS",
+          "+"
+        ],
+        [
+          "Z_SAVE",
+          "保存"
+        ],
+        [
+          "Z_LANG",
+          "EN / 中文"
+        ]
+      ]
+    }
+  ],
+  "settings": null,
+  "retiredSettings": null,
+  "config": null,
+  "startWidget": null,
+  "stateIds": {
+    "MAIN": 1
+  }
+}

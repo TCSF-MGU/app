@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.3.0",
+  "application": {
+    "uuid": "431ebac7-f84a-51b3-8da3-b8afa7ca025d",
+    "type": "OnlineApp",
+    "name": "bimmerhub_cid_bg",
+    "vendor": "bimmerhub",
+    "version": "0.1.51",
+    "defaultLanguage": "en_GB",
+    "stringBundleUuid": "6760c543-ada8-5d83-aa41-aeaffbde3591",
+    "resourceBundleUuid": "61edbb9c-e66a-5faf-a46e-aaf5f54d6e72",
+    "entryPoints": [
+      {
+        "name": "BIMMERHUB_CID_BG_ENTRY",
+        "uuid": "385ff5e2-38a4-5d22-a745-153bc7472bbe",
+        "textId": "SID_BIMMERHUB_CID_BG_TITLE",
+        "icon": "bimmerhub_cid_bg_icon.png",
+        "insertionStateId": 20974,
+        "insertionFocusId": 2,
+        "insertionMode": "INSERT_BELOW",
+        "insertionOrder": 0,
+        "insertionPriority": 0,
+        "previewType": "NONE",
+        "bookmarkable": true,
+        "private": false,
+        "appearance": "DEFAULT",
+        "isGroupHeader": false,
+        "insertionGroup": 0
+      }
+    ],
+    "uiDescriptions": [
+      {
+        "applicationFilePath": "./uiDescriptions/ID7/application.xml",
+        "uiDescriptionFilePath": "./uiDescriptions/ID7/uiDescription.json",
+        "hmi": [
+          "ID7"
+        ]
+      }
+    ],
+    "variantGroups": [
+      {
+        "stringsPath": "./variantGroups/Common/texts",
+        "resourcesPath": "./variantGroups/Common/images",
+        "hmi": [
+          "ID7"
+        ],
+        "brands": [
+          "BMW"
+        ]
+      }
+    ]
+  }
+}

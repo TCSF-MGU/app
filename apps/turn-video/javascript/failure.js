@@ -1,0 +1,1 @@
+"use strict";function code(e){const t=String(e||"");return/^(?:D-[A-Z][0-9])/.test(t)?t.slice(2,4):/^ICAM RELEASE UNCERTAIN/.test(t)?"C2":/(?:Video stopped:|Receiver unavailable|\/ RX (?!READY))/i.test(t)?"V1":/(?:ICAM|camera)/i.test(t)&&!/render/i.test(t)?"C1":/(?:render|frame|layer)/i.test(t)?"R3":"E1"}module.exports={code};

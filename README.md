@@ -1,5 +1,7 @@
 # TCsF 转向视频
 
+[0.1.51 源码与构建说明 / Source and build](SOURCE.md) · [App](apps/turn-video) · [Helper](native/cid-helper) · [易读副本 / Formatted JS](review)
+
 [发布页面与历史版本](https://github.com/TCSF-MGU/app/releases/tag/catalog)
 
 ## 0.1.51 Beta · 共用官方渲染器 / Shared official renderer

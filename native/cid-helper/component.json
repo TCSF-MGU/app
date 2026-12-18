@@ -1,0 +1,58 @@
+{
+  "id": "bimmerhub-cid-bg",
+  "kind": "tool",
+  "version": "0.1.51",
+  "title": "TC CID Background Helper",
+  "description": "Turn video Helper, adjustable layer geometry.",
+  "mguHmi": [
+    "ID7"
+  ],
+  "files": [
+    {
+      "path": "LICENSE.mgu-renderd",
+      "mode": "0644",
+      "sha256": "481b839c45d8426a0b561b5a4f8d7437dd22dc61e08c8a2817b16831fab1e86a"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "0644",
+      "sha256": "5d3e868e3c3fb4c3a39d0625f6358510236e039f27d77b75f3ee4b2d0b855fa6"
+    },
+    {
+      "path": "daemon.js",
+      "mode": "0644",
+      "sha256": "4bace444b0556aec3003bea97dd920e66d018ec1434718453ee888b696b8582f"
+    },
+    {
+      "path": "mgu_render_client.js",
+      "mode": "0644",
+      "sha256": "1ae7ec074243a62b411ef140cf3a5c3be6f7546ca369272b96d5394fb6c4d137"
+    },
+    {
+      "path": "zoom.js",
+      "mode": "0644",
+      "sha256": "5a561d6f083bfa69261c65e67258d2f1d2bcaff371e912988cf6b18a4db728ee"
+    }
+  ],
+  "units": [
+    {
+      "name": "bimmerhub-cid-bg.service"
+    },
+    {
+      "name": "bimmerhub-cid-bg.socket"
+    }
+  ],
+  "enable": [
+    {
+      "unit": "bimmerhub-cid-bg.socket",
+      "target": "sockets.target"
+    }
+  ],
+  "restart": [
+    "bimmerhub-cid-bg.service"
+  ],
+  "uninstallable": true,
+  "requires": {
+    "mgu-deploy": "0.7.0"
+  }
+}

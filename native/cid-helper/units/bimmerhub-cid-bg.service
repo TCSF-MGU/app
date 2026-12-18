@@ -1,0 +1,19 @@
+[Unit]
+Description=Parked CID one-shot background side preview
+Requires=bimmerhub-cid-bg.socket
+After=bimmerhub-cid-bg.socket
+[Service]
+User=root
+Group=mgu_wayland
+ExecStart=/usr/bin/node /var/opt/bimmerhub-cid-bg/current/daemon.js
+NoNewPrivileges=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+CPUQuota=30%
+MemoryLimit=64M
+TasksMax=16
+LimitCORE=0
+Nice=10

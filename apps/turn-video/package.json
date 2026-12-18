@@ -1,0 +1,25 @@
+{
+  "name": "bimmerhub_cid_bg",
+  "version": "0.1.51",
+  "description": "Beta 测试版。须配备原厂 360° 全景影像，且车辆处于点火运行状态。",
+  "main": "javascript/app.js",
+  "private": false,
+  "author": "bimmerhub",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=8.7.0"
+  },
+  "oapAppSettings": {
+    "maxDiskUsage": 20971520,
+    "cpuLimit": 60,
+    "memoryThresholdKB": 196608,
+    "priority": "PRIO_LOW",
+    "visibility": "FOREGROUND",
+    "latencyClass": "FOREGROUND",
+    "loggingId": "TCBG",
+    "userLoginRequired": false,
+    "backgroundPriority": 200,
+    "someipManifest": "manifest.json"
+  },
+  "mguAppStartType": "autostart"
+}
