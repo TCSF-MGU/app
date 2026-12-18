@@ -11,6 +11,20 @@ Based on **Side View**, TCsF Turn Video shows the left or right side camera on t
 
 ## Troubleshoot your vehicle
 
+### Windows Log Analyzer v1.0
+
+[Download the Windows tool and source](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-SideView-Log-Analyzer-Windows-v1.0.zip) · [Review the C# source](tools/windows/SideViewCheck.cs)
+
+**For Windows PCs only.** This unsigned utility reads exported logs locally. It cannot connect to the car or collect logs. Do not install the ZIP on your head unit.
+
+1. Extract the ZIP and open `SideViewCheck.exe` on Windows x64 with .NET Framework 4.8. Try `Example.log` for a simulated case.
+2. Enter your vehicle details without a VIN, then open your own exported text log. Compare the left and right camera timelines.
+3. Save `Report.txt` and `Agent-Task.md`. Review and redact the task before sharing it with your coding agent. If you have no log, use `No-Log-Task.md` instead.
+
+The ZIP includes the source, build script and offline tests. SHA-256 for the ZIP is `adb71e3b266d4f42190e775b273cc2369f38ec540397677ac4254c8ee90fc827`.
+
+### Browser self-check
+
 [Download the offline camera check](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Side-Camera-Check.html) · [Full troubleshooting guide and fault codes](docs/troubleshooting.md) · [Tool source](tools/side-camera-check.html)
 
 Save the HTML file on your computer and open it in a browser. Choose the symptom and fault code, then enter the installed versions if known. You can also paste a short log excerpt. The tool works offline, does not access the car and excludes raw logs from the support summary. Do not install it on the head unit.
