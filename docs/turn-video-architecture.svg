@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="748" viewBox="0 0 1120 748" role="img" aria-labelledby="title desc">
+<title id="title">TCsF Turn Video on BMW iDrive 7</title>
+<desc id="desc">The app selects a side using the turn signal. After parking checks and receiver and display setup, it requests the corresponding ICAM view. Camera 3/4 writes video to shared memory. The official renderer displays it over the center screen.</desc>
+<defs><marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#325FC2"/></marker><marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#007967"/></marker></defs>
+<rect width="1120" height="748" rx="20" fill="#f3f6fb"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142e49"><rect x="0" y="0" width="1120" height="91" rx="18" stroke="#112c47" stroke-width="1.5" fill="#112c47"/><text x="34" y="56" font-size="34" fill="#fff" font-weight="700" text-anchor="start">From turn signal to side view</text>
+<text x="1084" y="53" font-size="20" fill="#b9d6f7" font-weight="700" text-anchor="end">TCsF   /   iDrive 7   /   0.1.51</text>
+<text x="34" y="136" font-size="18" fill="#325FC2" font-weight="700" text-anchor="start">01    CONTROL</text>
+<text x="1085" y="136" font-size="19" fill="#425871" font-weight="400" text-anchor="end">Factory parking takes priority.</text>
+<rect x="34" y="160" width="258" height="138" rx="14" stroke="#bacdec" stroke-width="1.5" fill="#fff"/><text x="163" y="199" font-size="23" fill="#325FC2" font-weight="700" text-anchor="middle">Turn signal</text>
+<text x="163" y="234" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">BMW Light service</text>
+<text x="163" y="260" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Left or right indicator</text>
+<rect x="351" y="160" width="380" height="138" rx="14" stroke="#bacdec" stroke-width="1.5" fill="#fff"/><text x="541" y="199" font-size="23" fill="#325FC2" font-weight="700" text-anchor="middle">Turn Video App</text>
+<text x="541" y="234" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Left → view 3  ·  Right → view 4</text>
+<text x="541" y="260" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Checks camera availability</text>
+<rect x="790" y="160" width="296" height="138" rx="14" stroke="#bacdec" stroke-width="1.5" fill="#fff"/><text x="938" y="199" font-size="23" fill="#325FC2" font-weight="700" text-anchor="middle">CID Helper</text>
+<text x="938" y="234" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Verifies the connection</text>
+<text x="938" y="260" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Applies size and position</text>
+<path d="M292 229H347" fill="none" stroke="#325FC2" stroke-width="3" marker-end="url(#a0)"/><path d="M731 229H786" fill="none" stroke="#325FC2" stroke-width="3" marker-end="url(#a0)"/><path d="M541 298V351H210V432" fill="none" stroke="#325FC2" stroke-width="3" marker-end="url(#a0)"/><path d="M938 298V432" fill="none" stroke="#325FC2" stroke-width="3" marker-end="url(#a0)"/><text x="373" y="335" font-size="18" fill="#325FC2" font-weight="700" text-anchor="middle">Request view when ready</text>
+<text x="952" y="360" font-size="18" fill="#325FC2" font-weight="700" text-anchor="start">Set up layer</text>
+<text x="34" y="404" font-size="18" fill="#007967" font-weight="700" text-anchor="start">02    VIDEO</text>
+<text x="705" y="404" font-size="18" fill="#425871" font-weight="400" text-anchor="middle">The receiver writes frames for the renderer.</text>
+<rect x="34" y="436" width="208" height="150" rx="14" stroke="#9bcfc6" stroke-width="1.5" fill="#fff"/><text x="138" y="475" font-size="23" fill="#007967" font-weight="700" text-anchor="middle">Factory ICAM</text>
+<text x="138" y="510" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Selected side</text>
+<text x="138" y="536" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">camera feed</text>
+<rect x="286" y="436" width="212" height="150" rx="14" stroke="#9bcfc6" stroke-width="1.5" fill="#fff"/><text x="392" y="475" font-size="23" fill="#007967" font-weight="700" text-anchor="middle">Camera 3/4</text>
+<text x="392" y="510" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Receives video</text>
+<text x="392" y="536" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">over AVB</text>
+<rect x="542" y="436" width="212" height="150" rx="14" stroke="#9bcfc6" stroke-width="1.5" fill="#fff"/><text x="648" y="475" font-size="23" fill="#007967" font-weight="700" text-anchor="middle">Shared memory</text>
+<text x="648" y="510" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">Stores the latest</text>
+<text x="648" y="536" font-size="19" fill="#425871" font-weight="400" text-anchor="middle">I420 frames</text>
+<rect x="798" y="436" width="288" height="150" rx="14" stroke="#9bcfc6" stroke-width="1.5" fill="#fff"/><text x="942" y="472" font-size="23" fill="#007967" font-weight="700" text-anchor="middle">Official Renderer</text>
+<rect x="832" y="485" width="220" height="60" rx="6" stroke="#112c47" stroke-width="1.5" fill="#112c47"/><rect x="840" y="492" width="96" height="46" rx="3" stroke="#7399ab" stroke-width="1.5" fill="#7399ab"/><path d="M840 535L877 510H904L936 535" fill="none" stroke="#dae6ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M889 515L889 518 M889 525L889 532" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M950 530L969 515L987 520L1000 500L1039 522" fill="none" stroke="#6194ac" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M962 497L978 505L997 531L1014 534" fill="none" stroke="#f7bb63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="942" y="571" font-size="18" fill="#425871" font-weight="400" text-anchor="middle">Center display overlay</text>
+<path d="M242 512h40" fill="none" stroke="#007967" stroke-width="3" marker-end="url(#a1)"/><path d="M498 512h40" fill="none" stroke="#007967" stroke-width="3" marker-end="url(#a1)"/><path d="M754 512h40" fill="none" stroke="#007967" stroke-width="3" marker-end="url(#a1)"/><rect x="34" y="622" width="1052" height="92" rx="14" stroke="#edd8b9" stroke-width="1.5" fill="#fff4e2"/><text x="58" y="661" font-size="18" fill="#8e5016" font-weight="700" text-anchor="start">03    EXIT</text>
+<text x="196" y="659" font-size="20" fill="#112c47" font-weight="600" text-anchor="start">Signal off, hazards, parking takeover or fault → hide the overlay and end the session.</text>
+<text x="196" y="689" font-size="19" fill="#425871" font-weight="400" text-anchor="start">If the camera release cannot be confirmed, the app blocks further requests (C2).</text>
+</g></svg>
