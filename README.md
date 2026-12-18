@@ -1,11 +1,16 @@
-# TC-Downloads
-TCsF 车机应用公开下载。仅通过 Releases 提供安装包和使用说明。
+# TCsF 转向视频
 
-## 转向视频与后台升级
+[发布页面与历史版本](https://github.com/TCSF-MGU/app/releases/tag/catalog)
 
-请在 [发布页](https://github.com/TCSF-MGU/app/releases/tag/catalog) 确认可用版本。主程序与 **TC CID Background Helper** 是两个独立组件。停车后请在 MGU Store 查看各自的已安装版本和来源。使用原安装来源更新，遇到来源冲突请保留报错截图，不要强制覆盖。
+## 0.1.51 Beta · 共用官方渲染器 / Shared official renderer
 
-- 主程序 0.1.49 要求 Helper 至少为 0.1.49。若主程序已经更新而 Helper 仍旧，请单独更新 Helper。
-- 0.1.50 测试构建要求 Helper 至少为 0.1.50。请先更新 Helper，再更新主程序。商店提示等待重启时，请停车后重启主机并复核安装状态。
-- H4 表示后台未通过版本检查。请核对 Helper 版本和待重启状态。如果两者都正常，请记录完整错误码、主机软件版本和安装来源。出现 C2 时请停止测试。
-- 仅供配有原厂 360° 的 ID7 车辆停车测试。保留原厂泊车功能。USB 包不包含 mgu-deploy，需预先安装 0.7.0 或更高版本。
+[下载 0.1.51 USB 安装包 / Download USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.51-Beta-MGU-USB.zip)
+
+仅供配有原厂 360° 的 ID7 车辆停车测试。已完成离线测试，尚未实车验证。
+
+1. 拔掉旧安装盘，刷新内置 MGU Store 和 TCSF-MGU/app 的 Releases 源。使用原安装来源更新 Helper 和 App 至 **0.1.51**。若商店提示等待重启，请停车重启。
+2. 新清单和 USB 包均不再提供 Renderer。已安装 mgu-render 0.6.26 或更高版本可直接共用，其他应用需要新版时请通过内置官方源升级。离线安装前需已具备渲染器和 mgu-deploy 0.7.0 或以上。
+3. 如果 Renderer 仍显示旧来源且无法升级，请勿强制卸载。请将 Store、Updater、Renderer 版本和来源截图反馈给 TCSF-MGU。旧版 USB 包包含旧渲染器，仅留作备份，请勿用来更新渲染器。
+4. 卸载时先移除转向视频，再移除不再被依赖的 TC CID Background Helper。保留共享渲染器。H4 请核对 Helper 版本与重启状态。出现 C2 请停止测试。
+
+For parked testing only on ID7 with factory surround view. Offline tests only. Remove older USB media and refresh both the built-in Store and TCSF-MGU/app Releases. Upgrade Helper and App to **0.1.51**. This catalog and USB package no longer bundle Renderer. Use the built-in official source for Renderer 0.6.26+ and future upgrades. Offline installation requires Renderer and mgu-deploy 0.7.0+ already installed. Remove the app before removing an unused Helper. Keep the shared renderer installed. Please report migration issues to TCSF-MGU, including the installed versions and sources. Do not force removal or use older USB backups to update Renderer. Stop testing on C2.
