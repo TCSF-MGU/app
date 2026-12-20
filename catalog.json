@@ -4,23 +4,23 @@
     {
       "id": "bimmerhub_cid_bg",
       "kind": "app",
-      "version": "0.1.51",
+      "version": "0.1.57",
       "title": "TCsF 转向视频 Beta",
-      "description": "共用 MGU Store 官方渲染器 0.6.26 或以上。请刷新内置源并移除旧安装盘。",
+      "description": "设置分为浮窗位置设定、画面剪切和画面帧率。支持触屏或原车底栏。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "bimmerhub-cid-bg": "0.1.51",
+        "bimmerhub-cid-bg": "0.1.54",
         "mgu-render": "0.6.26",
-        "bimmerhub-cam34": "0.2.1"
+        "bimmerhub-cam34": "0.2.4"
       },
       "artifact": {
-        "name": "bimmerhub_cid_bg@0.1.51.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.51.tgz",
-        "size": 911117,
-        "sha256": "ac47d5f1da8d8f08754a32a217ee16597e149bf0d735dd55810d224882323a96"
+        "name": "bimmerhub_cid_bg@0.1.57.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.57.tgz",
+        "size": 921702,
+        "sha256": "2668779d4574a94ac405183ed59635f058ffb7f1ce6255070d4dc81138c683d9"
       },
       "icon": "https://github.com/TCSF-MGU/app/releases/download/catalog/layercheck.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f"
@@ -28,7 +28,7 @@
     {
       "id": "bimmerhub-cid-bg",
       "kind": "tool",
-      "version": "0.1.51",
+      "version": "0.1.54",
       "title": "TC CID Background Helper",
       "description": "支持来源失效后卸载。请先卸载依赖它的转向视频应用。",
       "uninstallable": true,
@@ -39,16 +39,16 @@
         "mgu-deploy": "0.7.0"
       },
       "artifact": {
-        "name": "bimmerhub-cid-bg@0.1.51.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.51.tgz",
-        "size": 11991,
-        "sha256": "5c75125bf584f2a3a595610c6bca134fe67866eccacc11b480f72039d0402b96"
+        "name": "bimmerhub-cid-bg@0.1.54.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cid-bg@0.1.54.tgz",
+        "size": 12809,
+        "sha256": "97a686d939f522436291c122d8dfa9f2d9c878f781dc119fd25d9cdc650280dd"
       }
     },
     {
       "id": "bimmerhub-cam34",
       "kind": "tool",
-      "version": "0.2.1",
+      "version": "0.2.4",
       "title": "TCsF 转向视频 · 摄像头接收器",
       "uninstallable": true,
       "mguHmi": [
@@ -58,12 +58,11 @@
         "mgu-deploy": "0.7.0"
       },
       "artifact": {
-        "name": "bimmerhub-cam34@0.2.1.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cam34@0.2.1.tgz",
-        "size": 304752,
-        "sha256": "22eb9d1098204cd328bda9753486c983876ddb176e17932204fa98f825207c78"
+        "name": "bimmerhub-cam34@0.2.4.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cam34@0.2.4.tgz",
+        "size": 306544,
+        "sha256": "6d2d21d9de731c9a1a6dbd1cbaf4638e1a2773f661d1d18685e568940b5b97d4"
       },
-      "optional": true,
       "description": "安装转向视频时自动补齐的摄像头接收器（GPL-3.0-or-later）。"
     }
   ]
