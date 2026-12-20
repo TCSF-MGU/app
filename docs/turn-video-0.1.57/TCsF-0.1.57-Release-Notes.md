@@ -1,7 +1,9 @@
 # TCsF 转向视频 Beta 0.1.57 / TCsF Turn Video Beta 0.1.57
 
-**发布状态 / Availability:** 0.1.57 已在一辆车上通过 USB 测试。本页先公开更新说明和演示图；应用商店暂未切换到 0.1.57。正在核对摄像头接收器 0.2.4 的对应源码，现有商店版仍可使用。  
-0.1.57 passed a USB test on one vehicle. This page publishes the changes and previews; the Store catalog has not switched to 0.1.57. The matching source for camera receiver 0.2.4 is still being verified.
+**发布状态 / Availability:** 0.1.57 已上架。请在 MGU Store 刷新 `TCSF-MGU/app` 的 Releases 源，再安装或更新。  
+0.1.57 is available. Refresh the `TCSF-MGU/app` Releases source in MGU Store, then install or update.
+
+[GitHub 发布页 / Release](https://github.com/TCSF-MGU/app/releases/tag/catalog) · [USB 安装包 / USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.57-Beta-MGU-USB.zip) · [0.2.4 接收器对应源码 / Receiver source](https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub-cam34-0.2.4-corresponding-source.tar.gz)
 
 ## 更新内容
 - 首页仅保留侧摄开关、状态、设置入口及 EN / 中文切换。双闪时显示「双闪已暂停」，正常暂停不显示故障码。
