@@ -23,14 +23,11 @@ The home page keeps the EN / 中文 switch. Compatible systems support direct to
 
 [完整中英文更新说明 / Full release notes](docs/turn-video-0.1.57/TCsF-0.1.57-Release-Notes.md) · [USB 安装包 / USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.57-Beta-MGU-USB.zip)
 
-<details>
-<summary>英文界面演示 / English interface previews</summary>
+### 英文界面演示 / English interface previews
 
 ![Home and Settings](docs/turn-video-0.1.57/TCsF-0.1.57-English-Home-and-Settings.png)
 
 ![Overlay Position, Image Crop and Frame Rate](docs/turn-video-0.1.57/TCsF-0.1.57-English-Position-Crop-FPS.png)
-
-</details>
 
 ## How it works
 
