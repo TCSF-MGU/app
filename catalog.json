@@ -4,9 +4,9 @@
     {
       "id": "bimmerhub_cid_bg",
       "kind": "app",
-      "version": "0.1.57",
+      "version": "0.1.58",
       "title": "TCsF 转向视频 Beta",
-      "description": "设置分为浮窗位置设定、画面剪切和画面帧率。支持触屏或原车底栏。",
+      "description": "优化转向触发和首帧显示，保留 400 ms 防残帧和原厂泊车优先。",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
@@ -17,10 +17,10 @@
         "bimmerhub-cam34": "0.2.4"
       },
       "artifact": {
-        "name": "bimmerhub_cid_bg@0.1.57.tgz",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.57.tgz",
-        "size": 921702,
-        "sha256": "2668779d4574a94ac405183ed59635f058ffb7f1ce6255070d4dc81138c683d9"
+        "name": "bimmerhub_cid_bg@0.1.58.tgz",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/bimmerhub_cid_bg@0.1.58.tgz",
+        "size": 918342,
+        "sha256": "606333f01faa18bb632c61fb7880b48a520b30a70a1305d53db0a7c42ec1770b"
       },
       "icon": "https://github.com/TCSF-MGU/app/releases/download/catalog/layercheck.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f"

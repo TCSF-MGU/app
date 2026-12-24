@@ -1,15 +1,24 @@
 # TCsF Turn Video
 
-**iDrive 7 · 0.1.57 Beta · Factory 360° Surround View required**
+**iDrive 7 · 0.1.58 Beta · Factory 360° Surround View required**
 
 Based on **Side View**, TCsF Turn Video shows the left or right side camera on the BMW center display when you signal a turn. The camera appears over the current screen and closes when you cancel the signal. Factory parking views take priority.
 
 > [!WARNING]
 > **Vehicle compatibility varies.** Some models and software versions have not been tested. On these vehicles, the video feed may be temporarily unavailable even when the app detects the turn signal. You may need to troubleshoot the setup yourself and adjust it to match your vehicle’s camera equipment and head unit software.
 >
-> This release passed desktop checks and a USB test on one vehicle. In-place Store updates have not been tested on a vehicle. Test while parked. **C2** means the app could not confirm that the camera session ended. Cancel the turn signal and stop testing. Do not repeatedly trigger the camera.
+> This release passed desktop checks and the author's vehicle test (video appeared around the second indicator flash). In-place Store updates have not been tested on a vehicle. Test while parked. **C2** means the app could not confirm that the camera session ended. Cancel the turn signal and stop testing. Do not repeatedly trigger the camera.
 
-## 0.1.57 Beta 更新 / What's new
+## 0.1.58 Beta 更新 / What's new
+
+- 首帧加速：优化转向触发、安全状态复查和首帧提交；作者实车约第二次闪灯出图，实际耗时因车型而异。
+- 保留 400 ms 防残帧、双闪暂停及原厂泊车优先。Helper 0.1.54、Cam34 0.2.4 和渲染器依赖均未变化。
+- Faster first frame: improved turn-signal handling, camera state checks and frame submission. On the author's vehicle, video appeared around the second indicator flash; timing varies by vehicle.
+- The 400 ms stale-frame guard, hazard pause and factory parking priority remain. Helper 0.1.54, Cam34 0.2.4 and the shared renderer requirement are unchanged.
+
+[0.1.58 USB 安装包 / USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.58-FirstFrame-Beta-MGU-USB.zip) · [Release notes](https://github.com/TCSF-MGU/app/releases/tag/catalog)
+
+## 保留的 0.1.57 设置功能 / Retained 0.1.57 settings
 
 | 设置 / Settings | 更新 / Changes |
 | --- | --- |
@@ -21,9 +30,9 @@ Based on **Side View**, TCsF Turn Video shows the left or right side camera on t
 
 The home page keeps the EN / 中文 switch. Compatible systems support direct touch; use the native button bar and iDrive controller otherwise. Hazard lights pause the side camera, and factory parking views take priority. Save changes while parked; they take effect on the next turn signal.
 
-[完整中英文更新说明 / Full release notes](docs/turn-video-0.1.57/TCsF-0.1.57-Release-Notes.md) · [USB 安装包 / USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.57-Beta-MGU-USB.zip)
+[0.1.57 历史更新说明 / Previous release notes](docs/turn-video-0.1.57/TCsF-0.1.57-Release-Notes.md) · [0.1.57 USB 备份 / Previous USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.57-Beta-MGU-USB.zip)
 
-### 英文界面演示 / English interface previews
+### 英文界面演示 / English interface previews (0.1.57 layout retained)
 
 ![Home and Settings](docs/turn-video-0.1.57/TCsF-0.1.57-English-Home-and-Settings.png)
 
@@ -39,11 +48,11 @@ The app waits for both the receiver and the display layer to be ready before req
 
 ## Install or update
 
-[Download the 0.1.57 USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.57-Beta-MGU-USB.zip) · [Release notes](https://github.com/TCSF-MGU/app/releases/tag/catalog)
+[Download the 0.1.58 USB package](https://github.com/TCSF-MGU/app/releases/download/catalog/TCsF-Turn-Video-v0.1.58-FirstFrame-Beta-MGU-USB.zip) · [Release notes](https://github.com/TCSF-MGU/app/releases/tag/catalog)
 
 1. Remove older USB media. Refresh the built-in MGU Store and the `TCSF-MGU/app` Releases source.
 2. Use the official Store's shared Renderer (`mgu-render` 0.6.26 or later). If a compatible version is already installed, keep it. For offline installation, install Renderer and `mgu-deploy` 0.7.0 or later beforehand.
-3. Install or update **Turn Video 0.1.57** from the refreshed source. The catalog supplies **Helper 0.1.54** and **camera receiver 0.2.4**. Do not uninstall the shared renderer. If the Store shows a pending restart, restart the head unit while parked.
+3. Install or update **Turn Video 0.1.58** from the refreshed source. If 0.1.57 is already installed with **Helper 0.1.54** and **camera receiver 0.2.4**, only the App needs updating. Keep existing dependencies and settings. Do not uninstall the shared renderer. If the Store shows a pending restart, restart the head unit while parked.
 
 ## Uninstall
 
@@ -60,7 +69,7 @@ Open **Turn Video** and check **Status** after a failed turn signal test while p
 | **H1** | The app could not connect to the Helper, or the connection closed before it was ready. | Check that TC CID Background Helper is installed. Complete any pending restart while parked. |
 | **H2** | The Helper rejected a command or the layout handshake failed. | Check the App and Helper versions. Compare Fixed layout with Full-screen overlay. |
 | **H3** | The Helper is already handling another session. | Cancel the signal and let the previous preview close before trying again. |
-| **H4** | The running Helper returned an unsupported or unrecognized version response. | The screen says **Update Helper 0.1.54+ [H4]**. The 0.1.57 Store package requires Helper **0.1.54 or newer**. Check the installed version and pending restart. |
+| **H4** | The running Helper returned an unsupported or unrecognized version response. | The screen says **Update Helper 0.1.54+ [H4]**. The 0.1.58 Store package requires Helper **0.1.54 or newer**. Check the installed version and pending restart. |
 | **R1** | The renderer reported unsupported logical display dimensions. | Record the reported width and height if available. Panel size in inches is not enough. |
 | **R2** | The Helper could not connect to Renderer, lost the connection, or could not obtain a video layer. | Check the official Store’s shared Renderer, version **0.6.26 or newer**. Do not force removal. |
 | **R3** | Layer placement, frame submission or display failed. A first-frame timeout can also appear here. | Note whether a picture ever appeared. Compare the same side in Fixed layout. |
