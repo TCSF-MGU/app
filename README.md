@@ -1,3 +1,15 @@
+# Meridian仪表主题 CN-beta 0.2.0
+
+iDrive 7 独立仪表主题，支持中英文、音乐卡片大小、长文字滚动、切歌动画和动态歌词。歌词取决于播放器发送的内容。已移除 BMW 原厂地图及自动回退，保留自动、WOC 和关闭。
+
+**已知问题：行驶结束后，转速表附近偶尔会出现小黑框。** 如影响读数，请停车后停止主题。
+
+在 MGU Store 刷新 TCSF-MGU/app，搜索 Meridian。需要 cluster-render 0.10.0+ 和 waze-on-cluster 0.18.0+。请先停止其他仪表主题。
+
+[USB 安装包](https://github.com/TCSF-MGU/app/releases/download/catalog/Meridian-CN-beta-0.2.0-USB.zip) · [对应源码](https://github.com/TCSF-MGU/app/releases/download/catalog/Meridian-CN-beta-0.2.0-Source.zip) · [原项目](https://github.com/Drake1804/meridian-cluster)
+
+---
+
 # TCsF Turn Video
 
 **iDrive 7 · 0.1.58 Beta · Factory 360° Surround View required**
