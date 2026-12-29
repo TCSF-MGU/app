@@ -4,16 +4,16 @@
     {
       "id": "meridian_tc",
       "kind": "app",
-      "title": "Meridian仪表主题 CN-beta 0.2.0",
-      "description": "iDrive 7 中文仪表，支持 WOC、音乐卡片和动态歌词。已知问题：行驶结束后，转速表附近偶尔会出现小黑框。",
-      "version": "0.2.0",
+      "title": "Meridian仪表主题 CN-beta 0.2.14",
+      "description": "左下角里程可选总里程、本次加油、本次行驶。主题配色可跟随驾驶模式、使用原版动态或固定颜色。限速牌可选自动、圆形或长方形。里程记录可控制中央窄条熄火结算。音乐卡片默认自动。已知问题：切换驾驶模式时，主题配色会稍有延迟，暂未优化。",
+      "version": "0.2.14",
       "icon": "https://github.com/TCSF-MGU/app/releases/download/catalog/meridian_tc.png",
       "iconSha256": "0d118ecc63ed98c8ab4302c5beddfc675926f2effe611f7f64c6f370408c1626",
       "artifact": {
-        "name": "meridian_tc@0.2.0.tgz",
-        "size": 11663388,
-        "sha256": "2987441d70f41d30e065fd886e0375c87e3e694368129c4ea64a3b6da8c91c94",
-        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/meridian_tc@0.2.0.tgz"
+        "name": "meridian_tc@0.2.14.tgz",
+        "size": 11668003,
+        "sha256": "aabda1772c7a777aa09ec69a966a31b3d434de2dcdb55b6cfb494ec11a528b54",
+        "url": "https://github.com/TCSF-MGU/app/releases/download/catalog/meridian_tc@0.2.14.tgz"
       },
       "requires": {
         "cluster-render": "0.10.0",
