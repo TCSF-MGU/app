@@ -1,12 +1,18 @@
-# Meridian仪表主题 CN-beta 0.2.0
+# Meridian仪表主题 CN-beta 0.2.14
 
 iDrive 7 独立仪表主题，支持中英文、音乐卡片大小、长文字滚动、切歌动画和动态歌词。歌词取决于播放器发送的内容。
 
-**已知问题：行驶结束后，转速表附近偶尔会出现小黑框。** 如影响读数，请停车后停止主题。
+## 更新内容（相比公开版 0.2.0）
+
+- 左下角里程可选「总里程」「本次加油」「本次行驶」。
+- 主题配色可跟随驾驶模式，也可选择原版动态或固定颜色。限速牌可选自动、圆形或长方形。
+- 「里程记录」可控制熄火结算，结算信息改在仪表中央窄条显示。
+- 音乐卡片默认自动。
+- 已知问题：切换驾驶模式时，主题配色会稍有延迟，暂未优化。
 
 在 MGU Store 刷新 TCSF-MGU/app，搜索 Meridian。需要 cluster-render 0.10.0+ 和 waze-on-cluster 0.18.0+。请先停止其他仪表主题。
 
-[USB 安装包](https://github.com/TCSF-MGU/app/releases/download/catalog/Meridian-CN-beta-0.2.0-USB.zip) · [对应源码](https://github.com/TCSF-MGU/app/releases/download/catalog/Meridian-CN-beta-0.2.0-Source.zip) · [原项目](https://github.com/Drake1804/meridian-cluster)
+[USB 安装包](https://github.com/TCSF-MGU/app/releases/download/catalog/Meridian-CN-beta-0.2.14-USB.zip) · [对应源码](https://github.com/TCSF-MGU/app/releases/download/catalog/Meridian-CN-beta-0.2.14-Source.zip) · [原项目](https://github.com/Drake1804/meridian-cluster)
 
 ---
 
