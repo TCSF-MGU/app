@@ -2,7 +2,9 @@
 
 **此版本初步测试中，如果有BUG请自主卸载**
 
-在 MGU Store 单独添加 GitHub 来源 `TCSF-MGU/app`，分支填写 `mtheme-cn-beta`，由车机从源码构建。原有来源不用更改。仅汉化中控，仪表保持原版。请停车后安装并先停止其他仪表主题。
+在 MGU Store 添加 GitHub 来源 `TCSF-MGU/app`，选择 **Branch → mtheme-cn-beta**。已使用该分支的用户可直接刷新。仅刷新 Releases 看不到此主题。已使用 TC Releases 的用户也可保留现有来源，另加 [TCSF-MGU/MTheme](https://github.com/TCSF-MGU/MTheme) 的 `main` 分支。两个入口提供相同应用，任选一个即可。
+
+保留原版车机端构建和信号检测。中控已汉化，仪表音乐页支持中文歌名、歌手和车机收到的动态歌词，保留原版数字、英文和动效。实际歌词取决于播放器和连接方式。请停车后安装并先停止其他仪表主题。
 
 ---
 
