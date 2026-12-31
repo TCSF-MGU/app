@@ -1,3 +1,11 @@
+## [MTheme 简体中文实验版 0.16.2](https://github.com/TCSF-MGU/app/tree/mtheme-cn-beta)
+
+**此版本初步测试中，如果有BUG请自主卸载**
+
+在 MGU Store 单独添加 GitHub 来源 `TCSF-MGU/app`，分支填写 `mtheme-cn-beta`，由车机从源码构建。原有来源不用更改。仅汉化中控，仪表保持原版。请停车后安装并先停止其他仪表主题。
+
+---
+
 # Meridian仪表主题 CN-beta 0.2.14
 
 iDrive 7 独立仪表主题，支持中英文、音乐卡片大小、长文字滚动、切歌动画和动态歌词。歌词取决于播放器发送的内容。
